@@ -1,16 +1,16 @@
 {
     "description": "XMake is an a cross-platform build utility based on lua",
-    "version": "3.1.2",
+    "version": "3.1.3",
     "homepage": "https://xmake.io/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/xmake-io/xmake/releases/download/v3.1.2/xmake-v3.1.2.win64.zip",
-            "hash": "sha256:be1c5fd5abec08ac14004daca7bfb1ec6e1f2f2dea94877de8f44dc6e0aed1b1"
+            "url": "https://github.com/xmake-io/xmake/releases/download/v3.1.3/xmake-v3.1.3.win64.zip",
+            "hash": "sha256:8f16f3753b4df38b2f5dc45c106d7ff853dbd8cffc406b6c70c7eda909e5eb3f"
         },
         "arm64": {
-            "url": "https://github.com/xmake-io/xmake/releases/download/v3.1.2/xmake-v3.1.2.arm64.zip",
-            "hash": "sha256:5d34c1a20f0df6db1aa72e7f04ab1fa157620201b25a47946d81f42ff9339e46"
+            "url": "https://github.com/xmake-io/xmake/releases/download/v3.1.3/xmake-v3.1.3.arm64.zip",
+            "hash": "sha256:83af05f04048314355a94fca7b9c99cea81174b6f3eaf11c6384fef3851c58e1"
         }
     },
     "extension": "zip",
