@@ -1,16 +1,16 @@
 {
     "description": "Curl is a command-line tool for transferring data specified with URL syntax.",
-    "version": "8.23.0.4",
+    "version": "8.24.0.1",
     "homepage": "https://curl.se/",
     "license": "https://github.com/curl/curl/blob/master/COPYING",
     "architecture": {
         "64bit": {
-            "url": "https://curl.se/windows/dl-8.23.0_4/curl-8.23.0_4-win64-mingw.zip",
-            "hash": "sha256:47bbc89aa5bd40279aa83a7e1988b0148487ba802032670fce3890941ab8f3d2"
+            "url": "https://curl.se/windows/dl-8.24.0_1/curl-8.24.0_1-win64-mingw.zip",
+            "hash": "sha256:12ebcfb9d525207a0857bebbaa06e7d5864cce0c862ea8b26aaa58ee70698d4a"
         },
         "arm64": {
-            "url": "https://curl.se/windows/dl-8.23.0_4/curl-8.23.0_4-win64a-mingw.zip",
-            "hash": "sha256:41b840f592746c0eb0fb5c80247bf2cd7beb95be9080453993a1f44a2ac15630"
+            "url": "https://curl.se/windows/dl-8.24.0_1/curl-8.24.0_1-win64a-mingw.zip",
+            "hash": "sha256:92f4639b44687f58b60bcb19ab5d96b2464becf765db1fa13c63354e47b9e1fa"
         }
     },
     "extension": "zip",
