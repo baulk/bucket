@@ -1,16 +1,16 @@
 {
     "description": "Python is a programming language. (Embedded Distribution)",
-    "version": "3.15.2",
+    "version": "3.15.3",
     "homepage": "https://www.python.org/",
     "license": "Python-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://www.python.org/ftp/python/3.15.2/python-3.15.2-embeddable-amd64.zip",
-            "hash": "sha256:25d4648d45e5270180015e64ebee166106d3cc980c786a37f8e815e5f44984de"
+            "url": "https://www.python.org/ftp/python/3.15.3/python-3.15.3-embeddable-amd64.zip",
+            "hash": "sha256:128d515db544b8ed8a94258562479612db6aff4655cf94248fdd7014685bc2d0"
         },
         "arm64": {
-            "url": "https://www.python.org/ftp/python/3.15.2/python-3.15.2-embeddable-arm64.zip",
-            "hash": "sha256:6b9589c9bbfe79b1500a0e35e2acf2df8f844c25380881cc64a925dfc113879a"
+            "url": "https://www.python.org/ftp/python/3.15.3/python-3.15.3-embeddable-arm64.zip",
+            "hash": "sha256:84f0528d3be6faed0b7e6ee667e1d7cdea026cfa2e85aced2d8bedc7e003f156"
         }
     },
     "extension": "zip",
