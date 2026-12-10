@@ -1,16 +1,16 @@
 {
     "description": "The package manager for Kubernetes",
-    "version": "1.37.2",
+    "version": "1.37.4",
     "homepage": "https://github.com/kubernetes/kubectl",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://dl.k8s.io/release/v1.37.2/kubernetes-client-windows-amd64.tar.gz",
-            "hash": "sha256:dddc47dcdd49df404be80dbaaa9a9036460bf8b213c29941aaba780a44b6b6fb"
+            "url": "https://dl.k8s.io/release/v1.37.4/kubernetes-client-windows-amd64.tar.gz",
+            "hash": "sha256:9edd486e43ccbc68a853aa0df875ebff5385ed299653aa5862943d86239042f0"
         },
         "arm64": {
-            "url": "https://dl.k8s.io/release/v1.37.2/kubernetes-client-windows-arm64.tar.gz",
-            "hash": "sha256:83f1fe982bec2b2702be2f73872bb6615e74716ff063812d1972a487a9602983"
+            "url": "https://dl.k8s.io/release/v1.37.4/kubernetes-client-windows-arm64.tar.gz",
+            "hash": "sha256:0e9acecd2ac61ef94f2220f2772d23875d24c376129dfe9d16aebc92d51584ad"
         }
     },
     "extension": "tar",
