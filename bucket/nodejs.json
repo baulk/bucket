@@ -1,16 +1,16 @@
 {
     "description": "As an asynchronous event driven JavaScript runtime, Node is designed to build scalable network applications.",
-    "version": "26.15.0",
+    "version": "26.15.1",
     "homepage": "https://nodejs.org",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://nodejs.org/dist/v26.15.0/node-v26.15.0-win-x64.zip",
-            "hash": "sha256:879421a4c4fc4c77a55c8e12ac1e1dadb3c4d4a52292d89d86a853468ba97f53"
+            "url": "https://nodejs.org/dist/v26.15.1/node-v26.15.1-win-x64.zip",
+            "hash": "sha256:d2547f11d5f9b9d227c73ae32ce7c47ea9acfdf1fe77421268909c5e0c37de1e"
         },
         "arm64": {
-            "url": "https://nodejs.org/dist/v26.15.0/node-v26.15.0-win-arm64.zip",
-            "hash": "sha256:bc314197252db356d936f0e3d9c5e6f7fe3440769d1e34360994dae99cbdf32b"
+            "url": "https://nodejs.org/dist/v26.15.1/node-v26.15.1-win-arm64.zip",
+            "hash": "sha256:41319cc1ed09ff2ec785fcc23343867d03e9479c5ebed3546a7fa50fb220729a"
         }
     },
     "extension": "zip",
